@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BargainBeacon — Black Friday Deal Finder</title>
+<meta name="description" content="151 real Black Friday and Cyber Monday deals, each price-checked 28 Nov 2026, with a visible deal score, new-low verdicts and cross-store price comparison.">
+<link rel="stylesheet" href="beacon.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23e63312'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-weight='bold'%3EB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <h1 class="logo">🔦 Bargain<b>Beacon</b></h1>
+    <p class="tag">Real Black Friday deals, price-checked — not just “on sale”.</p>
+    <p class="when">All prices checked <b>28 Nov 2026</b> · Black Friday / Cyber Monday weekend</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="hero" aria-label="Best deal of the weekend"></section>
+  <section class="stats" id="stats" aria-label="Deal counts"></section>
+  <section class="lows" id="lows-strip" aria-label="New lowest prices"></section>
+
+  <div class="toolbar" role="search">
+    <label class="field grow">Search deals
+      <input type="search" id="q" placeholder="Try “AirPods”, “Dyson”, “LEGO”… " autocomplete="off">
+    </label>
+    <label class="field">Category
+      <select id="dept">
+        <option>All</option><option>Audio</option><option>Wearables</option><option>Laptops</option>
+        <option>Tablets</option><option>TVs</option><option>Gaming</option><option>Smart Home</option>
+        <option>Phones</option><option>Accessories</option><option>Kitchen</option><option>Home</option>
+        <option>Tools</option><option>Fashion</option><option>Toys</option>
+      </select>
+    </label>
+    <label class="field">Store
+      <select id="store">
+        <option>All</option><option>Amazon</option><option>Best Buy</option><option>Walmart</option>
+        <option>Target</option><option>Home Depot</option><option>Lowe's</option><option>Kohl's</option>
+        <option>Macy's</option><option>Costco</option><option>Bass Pro Shops</option><option>Nintendo</option>
+        <option>Newegg</option><option>Kate Spade Outlet</option><option>Hoka</option>
+      </select>
+    </label>
+    <label class="field">Min. discount
+      <input type="range" id="minpct" min="0" max="70" step="10" value="0">
+      <span id="minpct-out">any</span>
+    </label>
+    <label class="field">Verdict
+      <select id="verdict">
+        <option value="all">All verdicts</option>
+        <option value="new-low">New lows only</option>
+        <option value="strong">Strong prices</option>
+        <option value="routine">Routine sales</option>
+      </select>
+    </label>
+    <label class="field">Sort by
+      <select id="sort">
+        <option value="score">Best deal score</option>
+        <option value="save">Biggest $ saving</option>
+        <option value="pct">Biggest % off</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+      </select>
+    </label>
+    <p class="count" id="count"></p>
+  </div>
+
+  <nav class="chips" id="dept-chips" aria-label="Browse by category"></nav>
+  <div class="grid" id="grid"></div>
+  <p class="compare-note" id="compare-note"></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>How to read this page.</b> Every deal shows its sale price, its usual price, the discount,
+    the store, a link to the product at that store, when the price was checked (28 Nov 2026) and
+    where it was read. The <b>deal score (0–100)</b> blends discount depth, dollars saved, whether
+    it is a new low, and what the “usual” price is — a store was-price counts more than a maker’s
+    list price, and a “comp. value” counts least, because the item may never have sold for that much.
+    <b>NEW LOW</b> means the lowest price ever seen for that product; <b>STRONG PRICE</b> is a deep,
+    real cut; <b>ROUTINE SALE</b> is a small, ordinary cut. Open any deal to see the evidence and,
+    where the product is sold at several stores, every store’s price side by side.</p>
+    <p>Prices change fast during Black Friday week — always confirm the price on the store’s page
+    before you buy. BargainBeacon is an independent deal finder, not affiliated with any store.</p>
+  </div>
+</footer>
+
+<div class="detail" id="detail"></div>
+<script type="module" src="beacon.js"></script>
+</body>
+</html>
